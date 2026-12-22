@@ -62,12 +62,12 @@ The editors for the next few issues are:
 
 | Issue | Date           | Editor |
 | ----- | -------------- | ------ |
-| #26   | Jan 2027       | TBC |
-| #27   | Feb 2027       | |
-| #28   | Mar 2027       | |
-| #29   | Apr 2027       | |
-| #30   | May 2027       | |
-| #31   | June 2027      | |
+| #25   | Jan 2027       | TBC |
+| #26   | Feb 2027       | |
+| #27   | Mar 2027       | |
+| #28   | Apr 2027       | |
+| #29   | May 2027       | |
+| #30   | June 2027      | |
 
 ## Code of conduct
 
