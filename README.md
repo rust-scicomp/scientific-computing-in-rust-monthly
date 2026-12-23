@@ -62,8 +62,8 @@ The editors for the next few issues are:
 
 | Issue | Date           | Editor |
 | ----- | -------------- | ------ |
-| #25   | Jan 2027       | TBC |
-| #26   | Feb 2027       | |
+| #25   | Jan 2027       | Reto Trappitsch |
+| #26   | Feb 2027       | Matthew Scroggs |
 | #27   | Mar 2027       | |
 | #28   | Apr 2027       | |
 | #29   | May 2027       | |
